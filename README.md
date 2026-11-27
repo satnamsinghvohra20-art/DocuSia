@@ -1,5 +1,11 @@
 # DocuSia — Secure Identity & Agreements
 
+<!-- portfolio-summary:start -->
+## Project overview
+**About:** Prototype for preparing Maharashtra legal agreements and related identity-verification workflows.
+**Deployment:** No public demo. Identity and legal-document handling need a secured, reviewed deployment and provider credentials.
+<!-- portfolio-summary:end -->
+
 **Tagline:** Smart Legal Drafting, UIDAI Biometrics & Statutory Compliance.
 
 > **DocuSia** is an enterprise legal platform for Maharashtra Leave & License agreements. Powered by Secure Identity & Agreements (SIA), it automates statutory stamp duty calculation, UIDAI biometric verification, and police tenant reporting with tamper-evident cryptographic security and instant PDF issuance.
